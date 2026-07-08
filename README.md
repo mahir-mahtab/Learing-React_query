@@ -1,89 +1,88 @@
-# React + TypeScript + Vite
+# Learing React Query
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A comprehensive example for future reference and review
 
-Currently, two official plugins are available:
+## Overview
 
+This repository contains the source code and supporting files for `Learing-React_query`. The README is organized to make the project easier to understand, set up, and maintain.
 
-## React Compiler
+## Repository Details
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- **Owner:** `mahir-mahtab`
+- **Repository:** `mahir-mahtab/Learing-React_query`
+- **Default branch:** `master`
+- **Visibility:** public
+- **Created:** 2025-10-07
+- **Last updated:** 2025-10-07
 
-Note: This will impact Vite dev & build performances.
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Express
+- TypeScript
+- Node.js
+- JavaScript
+- CSS
+- HTML
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Project Structure
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- `public/` - source or supporting project directory
+- `server/` - source or supporting project directory
+- `src/` - source or supporting project directory
+- `.gitignore` - project file
+- `eslint.config.js` - project file
+- `index.html` - project file
+- `package.json` - project file
+- `pnpm-lock.yaml` - project file
+- `README.md` - project file
+- `tsconfig.app.json` - project file
+- `tsconfig.json` - project file
+- `tsconfig.node.json` - project file
+- `vite.config.ts` - project file
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Getting Started
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Prerequisites
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- Install the runtime and tooling required for: React, Vite, Express, TypeScript, Node.js.
+- Git
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Installation
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-## Backend (Express)
-
-A minimal Express backend was added at `server/index.js` with a dummy endpoint:
-
-- GET /api/ping -> returns { message: 'pong', time: '<iso timestamp>' }
-
-To install backend dependencies and run the server (from the project root):
-
-```powershell
+```bash
+git clone https://github.com/mahir-mahtab/Learing-React_query
+cd Learing-React_query
 pnpm install
-pnpm run start:server
 ```
 
-The server listens on port 4000 by default. In development you can call the endpoint from the frontend at http://localhost:4000/api/ping
+## Usage
 
+Common commands inferred from the project files:
+
+| Task | Command |
+| --- | --- |
+| dev | `pnpm dev` |
+| build | `pnpm build` |
+| lint | `pnpm lint` |
+
+## Available NPM Scripts
+
+| Script | Command |
+| --- | --- |
+| `build` | `tsc -b && vite build` |
+| `dev` | `vite` |
+| `lint` | `eslint .` |
+| `preview` | `vite preview` |
+| `server` | `node server/index.js` |
+
+## Development Notes
+
+- Keep generated files, local environment files, and dependency folders out of version control.
+- Update this README when setup steps, scripts, or deployment requirements change.
+- Add tests or documented verification steps when introducing new behavior.
+
+## License
+
+No license file was detected. Add one if this project is intended for reuse or distribution.
